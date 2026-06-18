@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kinh nghiệm & Học vấn | Nguyễn Minh Khoa</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<link href="css/experience.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- Nav -->
+<header class="nav" id="top-nav">
+  <nav class="nav__inner">
+    <div class="nav__logo">MINH KHOA</div>
+    <div class="nav__links">
+      <a class="nav__link" href="index.html">Intro</a>
+      <a class="nav__link" href="skills.html">Skills</a>
+      <a class="nav__link" href="projects.html">Projects</a>
+      <a class="nav__link nav__link--active" href="experience.html">Exp</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+    </div>
+    <div class="nav__actions">
+      <button class="nav__btn" id="theme-toggle" aria-label="Đổi giao diện">
+        <span class="material-symbols-outlined">dark_mode</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+  <div class="circuit-trace-bg"></div>
+  <div class="side-glow"></div>
+
+  <section class="container">
+    <!-- Header -->
+    <div class="head">
+      <div class="eyebrow"><span class="eyebrow__line"></span><span class="mono eyebrow__text">TIMELINE_02_DATA_FETCH</span></div>
+      <h1 class="head__title">Kinh nghiệm &amp; Học vấn</h1>
+      <p class="head__desc">Hành trình xây dựng hệ thống từ những vi mạch đầu tiên cho đến các hạ tầng Backend quy mô lớn.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline__line"></div>
+
+      <!-- Exp 1 (left) -->
+      <div class="row reveal">
+        <div class="row__side row__side--left">
+          <div class="t-card t-card--cyan">
+            <span class="mono t-card__date cyan">2024–Hiện tại</span>
+            <h3 class="t-card__title">Lập trình viên Backend</h3>
+            <p class="mono t-card__org">TECHVINA SOLUTIONS</p>
+            <p class="t-card__text">Dẫn dắt phát triển REST API phục vụ hơn <b class="cyan">50.000</b> người dùng, tối ưu hóa cơ sở dữ liệu giúp giảm <b class="cyan">40%</b> thời gian phản hồi của server.</p>
+            <div class="t-tags t-tags--end"><span class="t-tag">Go</span><span class="t-tag">PostgreSQL</span><span class="t-tag">Redis</span></div>
+          </div>
+        </div>
+        <div class="node node--cyan"><div class="node__dot node__dot--pulse"></div></div>
+        <div class="row__side"></div>
+      </div>
+
+      <!-- Exp 2 (right) -->
+      <div class="row reveal">
+        <div class="row__side"></div>
+        <div class="node node--amber"><div class="node__dot node__dot--amber"></div></div>
+        <div class="row__side row__side--right">
+          <div class="t-card t-card--amber">
+            <span class="mono t-card__date amber">2022–2024</span>
+            <h3 class="t-card__title">Lập trình viên IoT (Freelance)</h3>
+            <p class="mono t-card__org">PROJECT_INDEPENDENT</p>
+            <p class="t-card__text">Hoàn thành hơn <b class="amber">10 dự án</b> phần cứng-phần mềm tùy chỉnh cho khách hàng địa phương, bao gồm hệ thống giám sát môi trường và tự động hóa nông nghiệp.</p>
+            <div class="t-tags"><span class="t-tag">ESP32</span><span class="t-tag">MQTT</span><span class="t-tag">C++</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education header -->
+      <div class="row reveal row--center">
+        <span class="edu-pill mono">HỌC VẤN &amp; CHỨNG CHỈ</span>
+      </div>
+
+      <!-- Education (left) -->
+      <div class="row reveal">
+        <div class="row__side row__side--left">
+          <div class="t-card t-card--plain">
+            <span class="mono t-card__date cyan">2020–2024</span>
+            <h3 class="t-card__title">Kỹ sư Điện tử - Viễn thông</h3>
+            <p class="mono t-card__org">ĐẠI HỌC BÁCH KHOA HÀ NỘI</p>
+            <div class="t-card__loc"><span class="material-symbols-outlined ico-sm">location_on</span><span>Hà Nội, Việt Nam</span></div>
+          </div>
+        </div>
+        <div class="node node--solid"><span class="material-symbols-outlined ico-sm node__ico">school</span></div>
+        <div class="row__side"></div>
+      </div>
+
+      <!-- Certifications (right) -->
+      <div class="row reveal row--top">
+        <div class="row__side"></div>
+        <div class="node node--outline"><span class="material-symbols-outlined ico-sm">verified</span></div>
+        <div class="row__side row__side--right">
+          <div class="certs">
+            <div class="cert">
+              <div class="cert__head">
+                <div class="cert__icon"><span class="material-symbols-outlined amber">cloud</span></div>
+                <h4 class="mono cert__title">AWS Certified Cloud Practitioner</h4>
+              </div>
+              <div class="cert__rule"></div>
+              <span class="mono cert__tag">Global Certification</span>
+            </div>
+            <div class="cert">
+              <div class="cert__head">
+                <div class="cert__icon"><span class="material-symbols-outlined cyan">router</span></div>
+                <h4 class="mono cert__title">Cisco CCNA</h4>
+              </div>
+              <div class="cert__rule"></div>
+              <span class="mono cert__tag">Network Associate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sys-deco">
+    <div class="mono">
+      <span>SYSTEM_STABLE</span>
+      <span class="sys-deco__line"></span>
+      <span class="sys-deco__dots"><i></i><i></i><i></i></span>
+      <span>NODE_042</span>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="mono footer__copy">© 2024 Nguyễn Minh Khoa. Built for the machine age.</div>
+    <div class="footer__links"><a href="#">Terminal</a><a href="#">Logs</a><a href="#">Source</a></div>
+  </div>
+</footer>
+
+<script src="js/experience.js"></script>
+</body>
+</html>

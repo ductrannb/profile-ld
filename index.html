@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nguyễn Minh Khoa | Full-stack & IoT Developer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<link href="css/hero.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- Sticky Top Navigation -->
+<header class="nav" id="top-nav">
+  <nav class="nav__inner">
+    <div class="nav__logo">NMK</div>
+    <div class="nav__links">
+      <a class="nav__link nav__link--active" href="index.html">Giới thiệu</a>
+      <a class="nav__link" href="skills.html">Kỹ năng</a>
+      <a class="nav__link" href="projects.html">Dự án</a>
+      <a class="nav__link" href="experience.html">Kinh nghiệm</a>
+      <a class="nav__link" href="contact.html">Liên hệ</a>
+    </div>
+    <div class="nav__actions">
+      <button class="nav__btn" id="theme-toggle" aria-label="Đổi giao diện">
+        <span class="material-symbols-outlined">light_mode</span>
+      </button>
+      <button class="nav__btn nav__menu" aria-label="Menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+  <div class="scroll-progress-line" id="scroll-progress"></div>
+</header>
+
+<main class="hero-main">
+  <div class="bg-grid"></div>
+  <div class="blob blob--cyan"></div>
+  <div class="blob blob--amber"></div>
+
+  <section class="hero">
+    <div class="hero__grid container">
+      <!-- Left: Content -->
+      <div class="hero__content">
+        <div class="hero__badge"><span class="mono">print('Hello, world!')</span></div>
+        <h1 class="hero__title">Nguyễn Minh Khoa</h1>
+        <h2 class="hero__subtitle">Lập trình viên Full-stack &amp; IoT</h2>
+        <p class="hero__desc">
+          Tôi xây dựng các hệ thống hoàn chỉnh, nơi phần mềm gặp gỡ phần cứng. Từ việc viết những API
+          backend sạch sẽ đến thiết kế mạch in PCB tùy chỉnh, tôi yêu thích việc biến những bài toán
+          thực tế thành sản phẩm hoạt động được. Đam mê của tôi nằm ở giao điểm giữa dòng code và mạch điện.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="projects.html">Xem dự án</a>
+          <button class="btn btn--outline">Tải CV</button>
+          <a class="btn btn--amber" href="contact.html">Liên hệ ngay</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><span class="stat__num">5+</span><span class="stat__label mono">YEARS_EXP</span></div>
+          <div class="stat__divider"></div>
+          <div class="stat"><span class="stat__num">20+</span><span class="stat__label mono">PROJECTS_DEPLOYED</span></div>
+          <div class="stat__divider"></div>
+          <div class="stat"><span class="stat__num">100%</span><span class="stat__label mono">IO_SUCCESS</span></div>
+        </div>
+      </div>
+
+      <!-- Right: Illustration -->
+      <div class="hero__visual">
+        <div class="hero__aura"></div>
+        <div class="hero__float">
+          <img alt="Circuit Board Illustration" class="hero__img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtovpdxzRYXSB-arcDx4_dw-cZsqyVrhRRR6Syy6_rOeo1jXvqXpfKvXbBr9Hath-F0M4y1jjHHxrTIXUjQX-dWMLRvLWIgntNDxsY07NAUKRoWyBqtVUg3LRWXHPrvyNQYkrJipAnKn675VOLNqBbOfiBOypK3tR50ilnqfzZXwE72XrxLKuC1aBkoKtBKdSl6-hjzLAOgmKAs_CYoQA2Y4L9SIQsdkYkovggEQMLOxkoiLEWVX-Zb3kQZMW8ET-yrt9H98iKVKE"/>
+          <div class="float-tag float-tag--cyan">
+            <span class="mono"><span class="dot dot--cyan"></span> SYSTEM_READY</span>
+          </div>
+          <div class="float-tag float-tag--amber">
+            <span class="mono"><span class="material-symbols-outlined ico-sm">bolt</span> IoT_INTEGRATED</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="circuit-trace"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="footer__logo">NMK</span>
+      <p class="mono footer__copy">© 2024 NMK. Made with code.</p>
+    </div>
+    <div class="footer__links">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="contact.html">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/hero.js"></script>
+</body>
+</html>

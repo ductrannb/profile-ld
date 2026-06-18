@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Liên hệ | Nguyễn Minh Khoa - Full-stack &amp; IoT Developer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<link href="css/contact.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- Nav -->
+<header class="nav">
+  <nav class="nav__inner">
+    <div class="nav__logo">MINH KHOA</div>
+    <div class="nav__links">
+      <a class="nav__link" href="index.html">Intro</a>
+      <a class="nav__link" href="skills.html">Skills</a>
+      <a class="nav__link" href="projects.html">Projects</a>
+      <a class="nav__link" href="experience.html">Exp</a>
+      <a class="nav__link nav__link--active" href="contact.html">Contact</a>
+    </div>
+    <div class="nav__actions">
+      <button class="nav__btn" id="theme-toggle" aria-label="Đổi giao diện">
+        <span class="material-symbols-outlined">dark_mode</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+  <div class="circuit-accent circuit-accent--v"></div>
+  <div class="circuit-accent circuit-accent--h"></div>
+
+  <div class="container">
+    <!-- Header -->
+    <div class="head">
+      <div class="status"><span class="dot dot--amber"></span><span class="mono status__text">Connection_Ready</span></div>
+      <h1 class="head__title">Liên hệ với tôi</h1>
+      <p class="head__desc">Bạn có một ý tưởng hoặc dự án? Hãy kết nối với tôi!</p>
+    </div>
+
+    <!-- 2-column grid -->
+    <div class="grid">
+      <!-- Form -->
+      <div class="form-card">
+        <div class="form-card__bar"></div>
+        <form id="contact-form">
+          <div class="field">
+            <label class="mono field__label" for="name">Họ tên</label>
+            <input class="mono field__input" id="name" placeholder="NGUYEN VAN A" type="text"/>
+            <span class="mono field__flag">INPUT_ACTIVE</span>
+          </div>
+          <div class="field">
+            <label class="mono field__label" for="email">Email</label>
+            <input class="mono field__input" id="email" placeholder="example@domain.com" type="email"/>
+            <span class="mono field__flag">INPUT_ACTIVE</span>
+          </div>
+          <div class="field">
+            <label class="mono field__label" for="message">Nội dung tin nhắn</label>
+            <textarea class="field__textarea" id="message" placeholder="Gõ tin nhắn của bạn tại đây..." rows="5"></textarea>
+            <span class="mono field__flag field__flag--box">BUFFERING...</span>
+          </div>
+          <button class="submit mono" type="submit">Gửi tin nhắn <span class="material-symbols-outlined ico-sm">send</span></button>
+        </form>
+      </div>
+
+      <!-- Details -->
+      <div class="details">
+        <div class="info-card">
+          <h3 class="mono info-card__title">Technical Info</h3>
+          <div class="info-card__rows">
+            <div class="info-row">
+              <span class="material-symbols-outlined cyan">mail</span>
+              <div>
+                <p class="mono info-row__cap">Primary Endpoint</p>
+                <a class="mono info-row__val" href="mailto:khoa.nguyen.dev@gmail.com">khoa.nguyen.dev@gmail.com</a>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="material-symbols-outlined cyan">location_on</span>
+              <div>
+                <p class="mono info-row__cap">Node Location</p>
+                <p class="mono info-row__val">Ho Chi Minh City, Vietnam</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="socials">
+          <a class="social" href="https://github.com">
+            <div class="social__left"><span class="material-symbols-outlined">code</span><span class="mono">GitHub</span></div>
+            <span class="mono social__handle">/minhkhoa_dev</span>
+          </a>
+          <a class="social" href="https://linkedin.com">
+            <div class="social__left"><span class="material-symbols-outlined">share</span><span class="mono">LinkedIn</span></div>
+            <span class="mono social__handle">/in/khoa-nguyen</span>
+          </a>
+        </div>
+
+        <div class="visual">
+          <img alt="Hardware interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJ-g2j5HE7GtPUa7gaJc_s-wfN_UtcmkbUpNSxQw8yZvBYU-rjUX1hD37zQj8llkFkocebOedbAcmNLjE3wSIY41Y2wi4WzBO_rclnaPdMrJbgnmYX4jiW8wymqfbhiFLLLE2ACAV5KnCm_-uW_0fhZsjQaOupsNW91PspZcjh4a08QE7XZO8zxXzCI-xX4636TseCimSVKZp0MqADZ46Fn5RcFBMBStFIF26vBT43pXUs-ysML7hKFJYat0a5_-xgKIOuMeusML4"/>
+          <div class="visual__overlay"></div>
+          <div class="visual__tag mono">HARDWARE_INTERFACE_V2.0</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="mono footer__copy">© 2026 Nguyễn Minh Khoa. Built for the machine age.</div>
+    <div class="footer__links"><a href="#">Terminal</a><a href="#">Logs</a><a href="#">Source</a></div>
+  </div>
+</footer>
+
+<script src="js/contact.js"></script>
+</body>
+</html>

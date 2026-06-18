@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dự án tiêu biểu | SYSTEM_ARCHITECT Portfolio</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<link href="css/projects.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- Nav -->
+<header class="nav">
+  <nav class="nav__inner">
+    <div class="nav__logo mono">DEV_CORE_SYSTEM</div>
+    <div class="nav__links">
+      <a class="nav__link" href="index.html">Intro</a>
+      <a class="nav__link" href="skills.html">Skills</a>
+      <a class="nav__link nav__link--active" href="projects.html">Projects</a>
+      <a class="nav__link" href="experience.html">Exp</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+    </div>
+    <div class="nav__actions">
+      <button class="nav__btn" id="theme-toggle" aria-label="Đổi giao diện">
+        <span class="material-symbols-outlined">dark_mode</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main class="page container">
+  <div class="circuit-line circuit-line--v"></div>
+  <div class="circuit-line circuit-line--h"></div>
+
+  <!-- Header -->
+  <header class="head">
+    <div class="eyebrow"><span class="eyebrow__line"></span><span class="mono eyebrow__text">Selected Works</span></div>
+    <h1 class="head__title">Dự án tiêu biểu</h1>
+    <p class="head__desc">
+      Nơi hội tụ của tư duy lập trình Full-stack và kỹ thuật phần cứng IoT.
+      Mỗi dự án là một lời giải cho các bài toán thực tế.
+    </p>
+  </header>
+
+  <!-- Project list -->
+  <div class="projects">
+    <!-- Project 1 -->
+    <article class="project reveal">
+      <div class="project__media">
+        <img alt="ArenaSync Project" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4bxXvqH4iHSA9ErINwYuHEU77IiwWdMzJQ11vxWg420Armp53OV9WKSw_yMXFtgEzYydr7H-bVUuJm3FJwzBCiyH3ZKegwBn0KY80dbfrGqB3wERJ26bhJrQUln3ED4hODC8ZnRprIPLI8u6SCHZPpcKeE_EvrXWnYSDPpUqVnZ63ihS22fMRCYnkY27erb9f7uyFwnwW_u4OkZKukiAsQvLSZXcWnGVdzfoa9RsP2-PVmRnxSXFG4wtS3NpdUjdqcmtXkGKdyek"/>
+      </div>
+      <div class="project__body">
+        <div>
+          <div class="project__title-row">
+            <h2 class="project__title">ArenaSync: Hệ thống Quản lý Giải đấu Thời gian thực</h2>
+            <a class="project__icon" href="#"><span class="material-symbols-outlined">link</span></a>
+          </div>
+          <div class="project__blocks">
+            <div><p class="mono project__label">// Bài toán</p><p class="project__text">Các giải đấu thể thao cần quản lý sơ đồ thi đấu và ghi nhận điểm số trực tiếp mà không phải làm thủ công trên giấy.</p></div>
+            <div><p class="mono project__label">// Giải pháp</p><p class="project__text">Nền tảng web full-stack kết hợp tay bấm điểm không dây tự thiết kế. Phần mềm quản lý xây bằng Laravel, tay bấm cầm tay không dây độ trễ thấp dùng giao thức ESP-NOW.</p></div>
+            <p class="mono project__role">Vai trò: Thiết kế và hàn mạch thủ công, khắc phục lỗi giao tiếp không dây, xây dựng toàn bộ API backend.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Laravel</span><span class="tag">ESP32</span><span class="tag">ESP-NOW</span><span class="tag">WebSocket</span><span class="tag">Flutter</span>
+          </div>
+        </div>
+        <div class="project__actions">
+          <button class="btn-view">View Details <span class="material-symbols-outlined ico-sm">arrow_forward</span></button>
+          <a class="project__gh" href="#" aria-label="GitHub"><span class="material-symbols-outlined">code</span></a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 2 (reversed) -->
+    <article class="project project--reverse reveal">
+      <div class="project__media">
+        <img alt="FlashLink Project" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGsvFaruFaJNla0KC5Ox8eeM7CJDbniFKG_xZhAaQpJ4sDMwieGpS7MoJESSsSjwug06ePatYMoFIFFNpG2wYlq5FmM_DdyqPxvQ6MmY5PAbGb4lKAwrmwkebLAJwk0JdUXplo5q5rllb1Avns1Y2sgdBAncQGa2GT_ZZa55LNfCengTR1fkk75bBl3_V0RPgsL4iM0EwvFLyIG1Fg5S0zGc7Omys2-xG8HT0pSeQVA3T1n7KwerXHbFI6f22UK7NCPKfhgDqmFZQ"/>
+      </div>
+      <div class="project__body">
+        <div>
+          <div class="project__title-row">
+            <h2 class="project__title">FlashLink: Mạch nạp USB tùy chỉnh</h2>
+            <a class="project__icon" href="#"><span class="material-symbols-outlined">settings_ethernet</span></a>
+          </div>
+          <div class="project__blocks">
+            <div><p class="mono project__label">// Bài toán</p><p class="project__text">Các mạch nạp có sẵn trên thị trường thiếu ổn định và không có tính năng bảo vệ đoản mạch, gây hỏng hóc cho thiết bị ngoại vi.</p></div>
+            <div><p class="mono project__label">// Giải pháp</p><p class="project__text">Thiết kế mạch in tích hợp chip CP2102 (USB-to-UART) với tính năng bảo vệ quá dòng tích hợp sẵn, tối ưu hóa kích thước và tính thẩm mỹ.</p></div>
+            <p class="mono project__role">Vai trò: Vẽ toàn bộ sơ đồ nguyên lý và mạch in, lắp ráp thủ công, xử lý sự cố phần cứng.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">EasyEDA</span><span class="tag">CP2102</span><span class="tag">Thiết kế PCB</span><span class="tag">Phần cứng</span>
+          </div>
+        </div>
+        <div class="project__actions">
+          <button class="btn-view">View Details <span class="material-symbols-outlined ico-sm">arrow_forward</span></button>
+          <a class="project__gh" href="#" aria-label="GitHub"><span class="material-symbols-outlined">code</span></a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="project reveal">
+      <div class="project__media">
+        <img alt="HomeSense Project" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPFzihAHdNoiHmpDS5vuusDgJ905iPwfVj-lWr84rJtdv-d_10ix3v_dT7MSkM9lkdeHRMEjSRQ7xIRlw6kMgs-JyIij_ylNKWUsvawj_O1GUCkfZU33YTunGkjbObGBULamWEzlJpmMbHHPiYQeDzk92mFj7_H29uWkzO5apBth0RLg437OO1cAgSFIkhed54QQRdHrJFq6l5PeyoXTZ1RdtIM52kZqwOJ-JEpoguY7Ea52hNyls1-VUkP7HR0XWwE1pfzwwZkOw"/>
+      </div>
+      <div class="project__body">
+        <div>
+          <div class="project__title-row">
+            <h2 class="project__title">HomeSense: Thiết bị Giám sát Môi trường IoT</h2>
+            <a class="project__icon" href="#"><span class="material-symbols-outlined">sensors</span></a>
+          </div>
+          <div class="project__blocks">
+            <div><p class="mono project__label">// Bài toán</p><p class="project__text">Cần giám sát nhiệt độ, độ ẩm theo thời gian thực từ xa cho nhiều khu vực khác nhau trong nhà với độ chính xác cao.</p></div>
+            <div><p class="mono project__label">// Giải pháp</p><p class="project__text">Mạng các node cảm biến ESP8266 gửi dữ liệu về dashboard trung tâm qua MQTT, kèm app Flutter cảnh báo khi các chỉ số vượt ngưỡng an toàn.</p></div>
+            <p class="mono project__role">Vai trò: Phát triển firmware, ứng dụng di động, triển khai server Docker-based.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">ESP8266</span><span class="tag">MQTT</span><span class="tag">Flutter</span><span class="tag">Docker</span>
+          </div>
+        </div>
+        <div class="project__actions">
+          <button class="btn-view">View Details <span class="material-symbols-outlined ico-sm">arrow_forward</span></button>
+          <a class="project__gh" href="#" aria-label="GitHub"><span class="material-symbols-outlined">code</span></a>
+        </div>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="mono footer__tag">SYSTEM_ARCHITECT // 2024</div>
+    <div class="mono footer__copy">© 2024 SYSTEM_ARCHITECT // ALL RIGHTS RESERVED</div>
+    <div class="footer__links">
+      <a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">Terminal</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/projects.js"></script>
+</body>
+</html>
